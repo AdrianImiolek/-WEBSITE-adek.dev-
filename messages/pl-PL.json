@@ -1,5 +1,33 @@
 {
-  "HomePage": {
+  "WelcomePage": {
     "title": "Witaj świecie!"
+  },
+    "ContactPage" : {
+    "title": "Strona kontaktowa!"
+  },
+  "Navbar": {
+    "about": "O nas",
+    "services": "Usługi",
+    "portfolio": "Portfolio",
+    "blog": "Blog",
+    "contact": "Kontakt"
+  },
+    "AboutPage": {
+    "title": "Strona o nas"
+  },
+  "ServicesPage": {
+    "title": "Strona z usługami"
+  },
+    "BlogPage": {
+    "title": "Tutaj znajduje się blog"
+  },
+    "PortfolioPage": {
+    "title": " Tutaj znajduje się portfolio"
+  },
+  "NotFound": {
+    "title": "Nie odnaleziono stron :("
+  },
+  "Footer": {
+    "title": "Jestem stopką"
   }
 }

@@ -6,17 +6,24 @@ export const routing = defineRouting({
     defaultLocale: 'en-UK',
     pathnames: {
         '/': '/',
-        '/home' : '/home',
         '/services': {
-            'pl-PL': "/usługi"
+            'pl-PL': "/uslugi"
         }
         ,
         '/about': {
-            'pl-PL': "/o-mnie"
+            'pl-PL': "/o-nas"
         }
         ,
         '/contact': {
             'pl-PL': "/kontakt"
+        }
+        ,
+        '/blog': {
+            'pl-PL': "/blog"
+        }
+        ,
+        '/portfolio': {
+            'pl-PL': "/portfolio"
         }
     },
     localePrefix: {

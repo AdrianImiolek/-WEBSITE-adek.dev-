@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-green-main: oklch(0.868498 0.2564 144.4054);
+  --color-gray-main: oklch(0.1822 0 0);
+  --color-gray-light: oklch(from var(--color-gray-main) calc(l + 0.03) c h);
+  --color-gray-lighter: oklch(from var(--color-gray-main) calc(l + 0.02) c h);
+  --color-gray-dark: oklch(from var(--color-gray-main) calc(l - 0.08) c h);
+  --color-white: oklch(0.982 0.0041 91.45);
+
+  --text-nav: clamp(1rem, 1.8rem + 1vw, 2.5rem);
+}
+
+:root {
+  font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color: var(--color-white);
+  background-color: var(--color-gray-main);
+}
+
+.wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.link {
+  transition: color 0.3s;
+}
+
+.link:hover {
+  color: var(--color-green-main);
+}
+
+.active {
+    color: var(--color-green-main);
+}

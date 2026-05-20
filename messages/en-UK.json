@@ -1,5 +1,33 @@
 {
-  "HomePage": {
+  "WelcomePage": {
     "title": "Hello world!"
+  },
+  "ContactPage" : {
+    "title": "Contact page!"
+  },
+  "Navbar": {
+    "about": "About us",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "blog": "Blog",
+    "contact": "Contact" 
+  },
+  "AboutPage": {
+    "title": "About page!"
+  },
+  "ServicesPage": {
+    "title": "Service page"
+  },
+  "BlogPage": {
+    "title": "Blog page"
+  },
+  "PortfolioPage": {
+    "title": "Portfolio page"
+  },
+    "NotFound": {
+    "title": "The webpage couldn't be found"
+  },
+  "Footer": {
+    "title": "I'm a footer"
   }
 }
