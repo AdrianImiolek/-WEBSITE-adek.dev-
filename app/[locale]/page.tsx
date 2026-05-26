@@ -1,6 +1,16 @@
-import { useTranslations } from "next-intl";
+import HomeAboutUs from "@/components/home/HomeAboutUs";
+import HomeHeroSection from "@/components/home/HomeHeroSection";
+import HomeServices from "@/components/home/HomeServices";
+
 
 export default function WelcomePage() {
-  const t = useTranslations("WelcomePage");
-  return <h1>{t("title")}</h1>;
+  return (
+    <>
+      <HomeHeroSection />
+      <main className="main">
+          <HomeAboutUs />
+          <HomeServices />
+      </main>
+    </>
+  );
 }

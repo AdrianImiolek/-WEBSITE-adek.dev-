@@ -2,13 +2,19 @@
 
 @theme {
   --color-green-main: oklch(0.868498 0.2564 144.4054);
+  --color-green-darker: oklch(from var(--color-green-main) calc(l - 0.15) c h);
   --color-gray-main: oklch(0.1822 0 0);
   --color-gray-light: oklch(from var(--color-gray-main) calc(l + 0.03) c h);
   --color-gray-lighter: oklch(from var(--color-gray-main) calc(l + 0.02) c h);
   --color-gray-dark: oklch(from var(--color-gray-main) calc(l - 0.08) c h);
   --color-white: oklch(0.982 0.0041 91.45);
+  
 
+  --text-h1: clamp(2.2rem, 2.5rem + 1vw, 4rem);
+  --text-h2: clamp(1.5rem, 2.3rem + 0.5vw, 3.2rem);
   --text-nav: clamp(1rem, 1.8rem + 1vw, 2.5rem);
+  --text-body: clamp(1rem, 1.3rem + 1vw, 2.2rem);
+  --text-btn: clamp(1rem, 1rem + 1vw, 2rem);
 }
 
 :root {
@@ -29,11 +35,11 @@ html {
 .wrapper {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 0 1rem;
 }
 
 .link {
   transition: color 0.3s;
+  cursor: pointer;
 }
 
 .link:hover {
@@ -41,5 +47,9 @@ html {
 }
 
 .active {
-    color: var(--color-green-main);
+  color: var(--color-green-main);
+}
+
+.span {
+  color: var(--color-green-main)
 }
